@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Cadê meu dinheiro — planilha para controlar entradas, gastos e investimentos, com painel do mês, metas e gráficos." />
+  <title>Cadê meu dinheiro | Planilha de Gerenciamento Financeiro</title>
+
+  <meta property="og:title" content="Cadê meu dinheiro | Planilha de Gerenciamento Financeiro" />
+  <meta property="og:description" content="Controle entradas, gastos e investimentos com painel mensal, metas e gráficos." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="Ir para o topo">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">Cadê meu dinheiro</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#o-que-tem">O que tem</a>
+        <a href="#prints">Imagens</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="btn btn--primary" data-checkout href="#">
+        Ir para o checkout
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobileMenu" id="mobileMenu" hidden>
+      <div class="container mobileMenu__inner">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#o-que-tem">O que tem</a>
+        <a href="#prints">Prints</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn--primary mobileMenu__cta" data-checkout href="#">
+          Ir para o checkout
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="pill">Google Sheets • Fácil de usar • Painel mensal</p>
+
+          <h1>
+            Pare de adivinhar.<br />
+            <span class="accent">Veja pra onde seu dinheiro vai</span> todo mês.
+          </h1>
+
+          <p class="lead">
+            A planilha <strong>Cadê meu dinheiro</strong> te ajuda a registrar <strong>entradas</strong>, <strong>gastos</strong> e
+            <strong>investimentos</strong> — com <strong>painel</strong>, <strong>metas</strong> e <strong>gráficos</strong> para enxergar tudo de forma simples.
+          </p>
+
+          <div class="hero__bullets">
+            <div class="bullet">✅ Entradas, saídas, investimentos e saldo do mês</div>
+            <div class="bullet">✅ Metas do mês em checklist</div>
+            <div class="bullet">✅ Gráficos: “de onde vem” e “onde gasta mais”</div>
+            <div class="bullet">✅ Aba de <strong>Distribuição de salário</strong> (despesas, metas e aportes)</div>
+          </div>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" data-checkout href="#">Comprar agora</a>
+          </div>
+
+          <p class="micro">
+            *Você será direcionado(a) para o checkout seguro da Kiwify.
+          </p>
+        </div>
+
+        <div class="hero__visual">
+          <div class="mock">
+            <div class="mock__bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="mock__title">Painel do mês (ex.: Janeiro)</span>
+            </div>
+            <img
+              src="./assets/print_janeiro.jpg"
+              alt="Print do painel mensal da planilha Cadê meu dinheiro"
+              loading="eager"
+            />
+          </div>
+
+          <div class="kpis">
+            <div class="kpi kpi--blue">
+              <strong>Painel mensal</strong>
+              <span>Visão rápida do mês</span>
+            </div>
+            <div class="kpi kpi--green">
+              <strong>Saldo e metas</strong>
+              <span>Organize prioridades</span>
+            </div>
+            <div class="kpi kpi--red">
+              <strong>Gráficos</strong>
+              <span>Enxergue padrões</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section__head">
+          <h2>O que você ganha com isso</h2>
+          <p>Clareza para tomar decisões melhores (sem complicação).</p>
+        </div>
+
+        <div class="grid3">
+          <article class="card">
+            <h3>Controle real do mês</h3>
+            <p>Você lança entradas e gastos e acompanha o resultado no painel do mês.</p>
+          </article>
+
+          <article class="card">
+            <h3>Menos “vazamento” de dinheiro</h3>
+            <p>O gráfico de “onde estou gastando mais” mostra rapidamente os maiores vilões.</p>
+          </article>
+
+          <article class="card">
+            <h3>Investimento como prioridade</h3>
+            <p>Aba de investimentos e distribuição de salário ajudam a manter constância nos aportes.</p>
+          </article>
+        </div>
+
+        <div class="callout">
+          <div class="callout__text">
+            <h3>Se você já pensou “cadê meu dinheiro?”…</h3>
+            <p>Essa planilha existe exatamente pra isso: transformar números soltos em visão clara.</p>
+          </div>
+          <a class="btn btn--primary" data-checkout href="#">Quero a planilha</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE TEM -->
+    <section class="section section--alt" id="o-que-tem">
+      <div class="container">
+        <div class="section__head">
+          <h2>O que tem dentro</h2>
+          <p>Baseado exatamente nas telas que você me enviou.</p>
+        </div>
+
+        <div class="features">
+          <div class="feature feature--blue">
+            <h3>Painel mensal (Janeiro a Dezembro)</h3>
+            <ul>
+              <li>Resumo de <strong>Entradas</strong>, <strong>Saídas</strong>, <strong>Investimentos</strong> e <strong>Saldo</strong></li>
+              <li>Listas para lançar <strong>entradas</strong>, <strong>gastos</strong> e <strong>investimentos</strong></li>
+              <li>Campo “<strong>Metas do mês</strong>” (checklist)</li>
+              <li>Gráficos: <strong>De onde vem meu dinheiro</strong> e <strong>Onde estou gastando mais</strong></li>
+            </ul>
+          </div>
+
+          <div class="feature feature--green">
+            <h3>Aba de Distribuição de salário</h3>
+            <ul>
+              <li>Campo de <strong>salário</strong></li>
+              <li>“Onde transferir” (ex.: banco principal / corretora)</li>
+              <li>Bloco de <strong>despesas fixas</strong></li>
+              <li><strong>Metas</strong> e <strong>investimentos</strong> com percentuais</li>
+              <li><strong>Gasto livre</strong> destacado</li>
+            </ul>
+          </div>
+
+          <div class="feature feature--yellow">
+            <h3>Organização por abas</h3>
+            <ul>
+              <li>Meus objetivos</li>
+              <li>Distribuição de salário</li>
+              <li>Janeiro a Dezembro</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stepsWrap">
+          <h3 class="stepsTitle">Como usar (em 3 passos)</h3>
+          <ol class="steps">
+            <li class="step">
+              <span class="step__num">1</span>
+              <div>
+                <h4>Preencha seu salário e distribuição</h4>
+                <p>Defina despesas fixas, metas e investimentos.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num">2</span>
+              <div>
+                <h4>Lance entradas e gastos do mês</h4>
+                <p>Use categorias e descrições (rápido e direto).</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num">3</span>
+              <div>
+                <h4>Acompanhe gráficos e saldo</h4>
+                <p>Veja onde ajustar e mantenha consistência nos investimentos.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="center">
+          <a class="btn btn--primary btn--lg" data-checkout href="#">Ir para o checkout</a>
+          <p class="micro">Compra segura via Kiwify.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINTS -->
+    <section class="section" id="prints">
+      <div class="container">
+        <div class="section__head">
+          <h2>Pequeno spoiler da planilha</h2>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <button class="shot" data-full="./assets/print_janeiro.jpg" aria-label="Ampliar print do painel mensal">
+            <img src="./assets/print_janeiro.jpg" alt="Painel mensal com entradas, saídas, investimentos, saldo e gráficos" loading="lazy">
+          </button>
+
+          <button class="shot" data-full="./assets/print_distribuicao.jpg" aria-label="Ampliar print de distribuição de salário">
+            <img src="./assets/print_distribuicao.jpg" alt="Distribuição de salário com despesas fixas, metas, investimentos e gasto livre" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <h2>Perguntas frequentes</h2>
+          <p>Se você me disser como entrega (cópia do Sheets / arquivo), eu deixo este FAQ 100% no seu fluxo.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Funciona no Google Sheets?</summary>
+            <div class="faq__content">
+              <p>Sim — a planilha foi feita no Google Sheets.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Eu preciso entender de finanças?</summary>
+            <div class="faq__content">
+              <p>Não. A ideia é ser simples: lançar entradas/saídas/investimentos e acompanhar o painel e os gráficos.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Como eu recebo após pagar?</summary>
+            <div class="faq__content">
+              <p>Após o pagamento, você recebe o acesso conforme o processo do checkout (Kiwify).</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Isso é consultoria financeira?</summary>
+            <div class="faq__content">
+              <p>Não. É uma ferramenta de organização e controle financeiro pessoal.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="finalCta">
+          <div>
+            <h3>Pronto(a) para parar de se perguntar “cadê meu dinheiro?”</h3>
+            <p>Organize o mês, enxergue padrões e invista com consistência.</p>
+          </div>
+          <a class="btn btn--primary btn--lg" data-checkout href="#">Comprar agora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CTA fixo -->
+  <div class="stickyCta" id="stickyCta" role="region" aria-label="Chamada para ação">
+    <div class="container stickyCta__inner">
+      <div class="stickyCta__text">
+        <strong>Cadê meu dinheiro</strong>
+        <span>Planilha de gerenciamento financeiro</span>
+      </div>
+      <a class="btn btn--primary" data-checkout href="#">Checkout</a>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar">×</button>
+    <img class="lightbox__img" id="lightboxImg" alt="Imagem ampliada" />
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Cadê meu dinheiro. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
